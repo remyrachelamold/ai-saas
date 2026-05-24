@@ -1,0 +1,6 @@
+@import 'tailwindcss';
+@config '../../tailwind.config.js';
+
+/* Explicit content paths (Tailwind v4 also auto-detects via Vite) */
+@source '../../index.html';
+@source '../**/*.{js,jsx,ts,tsx}';
